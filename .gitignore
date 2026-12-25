@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+# Raw downloads: the Global Macro Database must not be re-hosted
+data/raw/
+# Private notes
+claude.md
+CLAUDE.md
+.claude/
+.streamlit/secrets.toml
+# Old versions, not used by the project any more
+archive/
+Explore_WDI_Cambodia.ipynb
+wdi_panel_raw.csv

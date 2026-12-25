@@ -1,0 +1,7 @@
+# Needed by the dashboard (Streamlit Cloud installs this file).
+# Versions are fixed so the online dashboard matches the one tested here.
+# For the notebooks, install requirements-notebooks.txt as well.
+streamlit==1.69.0
+pandas==3.1.2
+numpy==2.5.5
+altair==6.4.0

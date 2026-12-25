@@ -1,0 +1,11 @@
+# Project notebooks
+pandas
+scikit-learn
+joblib
+matplotlib
+wbgapi
+global-macro-data
+openpyxl
+ipykernel
+nbconvert
+nbformat
